@@ -1,0 +1,14 @@
+function Display(No)
+{
+  let i =0
+
+   for(i =0 ; i <=No ; i++)
+   {
+      console.log("Jay Ganesh")
+   }
+}
+function main()
+{
+  Display(9)
+}
+main()
